@@ -1,9 +1,9 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Gearwright
 ## Notes: Best-in-slot enchants, gems, consumables and secondary stat targets for your spec, next to the character frame.
 ## Notes-deDE: Beste Verzauberungen, Edelsteine, Verbrauchsgüter und Zielwerte der Sekundärwerte für deine Spezialisierung, direkt am Charakterfenster.
 ## Author: Lars Gossard
-## Version: 0.2.1
+## Version: 0.2.2
 ## X-Email: lars@lasse-tech.de
 ## X-Website: https://github.com/lasse-tech/gearwright
 ## X-Donate: https://buymeacoffee.com/gossardla

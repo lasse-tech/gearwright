@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), [Semantic Vers
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-20
+
+### Changed
+- Retail interface 120107 (12.1.7)
+- Mythic+ and raid data refreshed (2026-12-20)
+
 ## [0.2.1] - 2026-11-06
 
 ### Changed
